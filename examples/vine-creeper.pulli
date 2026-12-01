@@ -1,0 +1,7 @@
+# Type 2 (regular matrix kolam): the dots form an m x n rectangle.
+name "Rectangular sikku"
+
+def R(n) = dots(n + 1, n)
+
+draw sikku seed 2
+render R(3)

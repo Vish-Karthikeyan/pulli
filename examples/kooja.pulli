@@ -1,0 +1,8 @@
+# Type 3d: a square of dots with its corners varied (here, removed).
+name "Square with cut corners"
+
+let edge = [ . ]
+def K(n) = pad(dots(n - 2, 1), n, 1) / dots(n, n - 2) / pad(dots(n - 2, 1), n, 1)
+
+draw sikku seed 4
+render K(5)

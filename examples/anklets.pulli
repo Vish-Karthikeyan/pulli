@@ -1,0 +1,12 @@
+# Type 3e: a recursive cross. M(n) is four copies of M(n-1) around a centre dot:
+# a vertical arm and a horizontal arm, superimposed (the paper's S1 + S2).
+# Drawn with the paper's instruction for this kolam: a diamond around each dot.
+name "Anklets of Krishna"
+
+def M(1) = [ . ]
+def M(n) = (pad(M(n-1), 2 * w(M(n-1)) + 1, w(M(n-1))) / pad([ . ], 2 * w(M(n-1)) + 1, 1) / pad(M(n-1), 2 * w(M(n-1)) + 1, w(M(n-1)))) + pad(M(n-1) | pad([ . ], 1, w(M(n-1))) | M(n-1), 2 * w(M(n-1)) + 1, 2 * w(M(n-1)) + 1)
+
+draw rules
+  diamond .
+
+render M(3)

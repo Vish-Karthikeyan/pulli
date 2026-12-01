@@ -1,0 +1,13 @@
+# Labelled dots with Narasimhan-style rules: lay out the pulli, then follow
+# simple instructions that refer to the labels.
+name "Labelled lotus"
+
+let L = [ _ . _ . _ ; . _ a _ . ; _ a b a _ ; . _ a _ . ; _ . _ . _ ]
+
+draw rules
+  circle b
+  join a b
+  diamond a
+  diamond .
+
+render L

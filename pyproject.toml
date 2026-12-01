@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pulli"
+version = "0.1.0"
+description = "A small rule-based programming language for kolam, after Siromoney, Siromoney & Krithivasan (1974)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Vish Karthikeyan" }]
+requires-python = ">=3.8"
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Artistic Software"]
+
+[project.scripts]
+pulli = "pulli.__main__:main"
+
+[tool.setuptools]
+packages = ["pulli"]
